@@ -58,7 +58,7 @@
       "nombre": "Sendero del río Borosa",
       "provincia": "Jaén",
       "municipio": "Santiago-Pontones",
-      "dificultad": "DIFICIL",
+      "dificultad": "MODERADA",
       "distancia_km": 7.3,
       "desnivel_m": 270,
       "duracion_min": 130,
@@ -66,7 +66,7 @@
       "lat_inicio": 38.0155,
       "lon_inicio": -2.86221,
       "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/rio-borosa.gpx",
-      "descripcion": "Clásico de la Sierra de Cazorla: Cerrada de Elías, cascadas, túneles del canal y la Laguna de Valdeazores. Larga: sal temprano y lleva agua.",
+      "descripcion": "Remonta el río Borosa por la Cerrada de Elías hasta la central hidroeléctrica de los Órganos y su cascada. Las cifras son solo de la ida; se vuelve por el mismo camino. El sendero sigue por los túneles del canal hasta la Laguna de Valdeazores, pero este trazado no llega.",
       "osm_relacion": 17630223
     },
     {
@@ -128,7 +128,7 @@
       "lat_inicio": 36.7681,
       "lon_inicio": -5.38106,
       "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/pinsapar-grazalema.gpx",
-      "descripcion": "Bosque de pinsapos en la Sierra del Pinar, desde el puerto de las Palomas hasta Benamahoma. Acceso regulado con permiso.",
+      "descripcion": "Lineal de bajada por el bosque de pinsapos de la Sierra del Pinar: sale de la carretera CA-9104 (Grazalema–Zahara), sube unos 300 m y baja hasta Benamahoma (unos 910 m de bajada en total). Conviene dejar un coche en Benamahoma. Acceso regulado con permiso.",
       "osm_relacion": 10364043
     },
     {
