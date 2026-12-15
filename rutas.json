@@ -2,6 +2,8 @@
   "version": 1,
   "actualizado": "2026-12-15",
   "aviso": "Datos aproximados y orientativos. Antes de salir, consulta la información oficial del espacio natural y la previsión.",
+  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es)",
+  "licencia_gpx": "© colaboradores de OpenStreetMap, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/)",
   "rutas": [
     {
       "id": "cahorros-monachil",
@@ -13,10 +15,11 @@
       "desnivel_m": 350,
       "duracion_min": 180,
       "circular": true,
-      "lat_inicio": 37.1336,
-      "lon_inicio": -3.5372,
-      "gpx_url": null,
-      "descripcion": "Desfiladero del río Monachil con pasarelas colgantes, túneles en la roca y pasos estrechos en los que hay que agacharse. Muy concurrida los fines de semana."
+      "lat_inicio": 37.13049,
+      "lon_inicio": -3.53553,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/cahorros-monachil.gpx",
+      "descripcion": "Desfiladero del río Monachil con pasarelas colgantes, túneles en la roca y pasos estrechos en los que hay que agacharse. Muy concurrida los fines de semana.",
+      "osm_relacion": 11894279
     },
     {
       "id": "rio-chillar",
@@ -28,10 +31,11 @@
       "desnivel_m": 300,
       "duracion_min": 300,
       "circular": false,
-      "lat_inicio": 36.7613,
-      "lon_inicio": -3.8796,
-      "gpx_url": null,
-      "descripcion": "Ruta de ida y vuelta caminando por el cauce del río hasta los Cahorros del Chíllar. Calzado que se pueda mojar; no la hagas si hay riesgo de tormenta."
+      "lat_inicio": 36.76423,
+      "lon_inicio": -3.87198,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/rio-chillar.gpx",
+      "descripcion": "Ruta de ida y vuelta caminando por el cauce del río hasta los Cahorros del Chíllar. Calzado que se pueda mojar; no la hagas si hay riesgo de tormenta.",
+      "osm_relacion": 19872871
     },
     {
       "id": "torcal-verde",
@@ -43,10 +47,11 @@
       "desnivel_m": 100,
       "duracion_min": 75,
       "circular": true,
-      "lat_inicio": 36.9535,
-      "lon_inicio": -4.5443,
-      "gpx_url": null,
-      "descripcion": "Paseo entre las formas kársticas del Paraje Natural del Torcal, con salida y llegada en el centro de visitantes. Ideal con niños."
+      "lat_inicio": 36.95317,
+      "lon_inicio": -4.54449,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/torcal-verde.gpx",
+      "descripcion": "Paseo entre las formas kársticas del Paraje Natural del Torcal, con salida y llegada en el centro de visitantes. Ideal con niños.",
+      "osm_relacion": 7095015
     },
     {
       "id": "rio-borosa",
@@ -58,10 +63,11 @@
       "desnivel_m": 650,
       "duracion_min": 420,
       "circular": false,
-      "lat_inicio": 37.964,
-      "lon_inicio": -2.882,
-      "gpx_url": null,
-      "descripcion": "Clásico de la Sierra de Cazorla: Cerrada de Elías, cascadas, túneles del canal y la Laguna de Valdeazores. Larga: sal temprano y lleva agua."
+      "lat_inicio": 38.0155,
+      "lon_inicio": -2.86221,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/rio-borosa.gpx",
+      "descripcion": "Clásico de la Sierra de Cazorla: Cerrada de Elías, cascadas, túneles del canal y la Laguna de Valdeazores. Larga: sal temprano y lleva agua.",
+      "osm_relacion": 17630223
     },
     {
       "id": "mulhacen-capileira",
@@ -118,10 +124,11 @@
       "desnivel_m": 600,
       "duracion_min": 300,
       "circular": false,
-      "lat_inicio": 36.772,
-      "lon_inicio": -5.399,
-      "gpx_url": null,
-      "descripcion": "Bosque de pinsapos en la Sierra del Pinar, desde el puerto de las Palomas hasta Benamahoma. Acceso regulado con permiso."
+      "lat_inicio": 36.7681,
+      "lon_inicio": -5.38106,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/pinsapar-grazalema.gpx",
+      "descripcion": "Bosque de pinsapos en la Sierra del Pinar, desde el puerto de las Palomas hasta Benamahoma. Acceso regulado con permiso.",
+      "osm_relacion": 10364043
     },
     {
       "id": "genoveses-monsul",
@@ -163,10 +170,11 @@
       "desnivel_m": 200,
       "duracion_min": 120,
       "circular": false,
-      "lat_inicio": 37.874,
-      "lon_inicio": -6.665,
-      "gpx_url": null,
-      "descripcion": "Camino empedrado entre castaños y huertas que une dos pueblos de la Sierra de Aracena."
+      "lat_inicio": 37.87545,
+      "lon_inicio": -6.66037,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/alajar-linares.gpx",
+      "descripcion": "Camino empedrado entre castaños y huertas que une dos pueblos de la Sierra de Aracena.",
+      "osm_relacion": 2534414
     },
     {
       "id": "cerrada-utrero",
@@ -178,10 +186,11 @@
       "desnivel_m": 80,
       "duracion_min": 45,
       "circular": true,
-      "lat_inicio": 37.889,
-      "lon_inicio": -2.971,
-      "gpx_url": null,
-      "descripcion": "Paseo corto junto al nacimiento del Guadalquivir: pasarela a media pared y el salto de Linarejos."
+      "lat_inicio": 37.92376,
+      "lon_inicio": -2.92899,
+      "gpx_url": "https://fernandocamo.github.io/trazo-data/gpx/cerrada-utrero.gpx",
+      "descripcion": "Paseo corto junto al nacimiento del Guadalquivir: pasarela a media pared y el salto de Linarejos.",
+      "osm_relacion": 17464592
     }
   ]
 }
