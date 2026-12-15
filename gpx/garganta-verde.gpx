@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trazo-data (Overpass API)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Garganta Verde (SL-A 118)</name>
+    <desc>Trazado de la relación 10364032 de OpenStreetMap («SL-A 118 La Garganta Verde»). © colaboradores de OpenStreetMap, datos disponibles bajo la licencia ODbL.</desc>
+    <copyright author="colaboradores de OpenStreetMap"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+    <link href="https://www.openstreetmap.org/relation/10364032"><text>Relación 10364032 en OpenStreetMap</text></link>
+  </metadata>
+  <trk>
+    <name>Garganta Verde (SL-A 118)</name>
+    <trkseg>
+      <trkpt lat="36.8084063" lon="-5.3922045"/>
+      <trkpt lat="36.8084083" lon="-5.3923118"/>
+      <trkpt lat="36.8085979" lon="-5.3925608"/>
+      <trkpt lat="36.8087332" lon="-5.3933708"/>
+      <trkpt lat="36.8088800" lon="-5.3935783"/>
+      <trkpt lat="36.8090822" lon="-5.3937818"/>
+      <trkpt lat="36.8092351" lon="-5.3939077"/>
+      <trkpt lat="36.8095438" lon="-5.3940305"/>
+      <trkpt lat="36.8096730" lon="-5.3942281"/>
+      <trkpt lat="36.8097402" lon="-5.3944711"/>
+      <trkpt lat="36.8099206" lon="-5.3946743"/>
+      <trkpt lat="36.8104078" lon="-5.3950314"/>
+      <trkpt lat="36.8110311" lon="-5.3948844"/>
+      <trkpt lat="36.8113777" lon="-5.3951274"/>
+      <trkpt lat="36.8119295" lon="-5.3953527"/>
+      <trkpt lat="36.8122726" lon="-5.3952157"/>
+      <trkpt lat="36.8125945" lon="-5.3949904"/>
+      <trkpt lat="36.8129447" lon="-5.3951318"/>
+      <trkpt lat="36.8131180" lon="-5.3953792"/>
+      <trkpt lat="36.8133753" lon="-5.3955945"/>
+      <trkpt lat="36.8138926" lon="-5.3959226"/>
+      <trkpt lat="36.8142211" lon="-5.3963043"/>
+      <trkpt lat="36.8146566" lon="-5.3967223"/>
+      <trkpt lat="36.8148794" lon="-5.3966339"/>
+      <trkpt lat="36.8151164" lon="-5.3967532"/>
+      <trkpt lat="36.8155479" lon="-5.3967709"/>
+      <trkpt lat="36.8156151" lon="-5.3969299"/>
+      <trkpt lat="36.8155515" lon="-5.3971022"/>
+      <trkpt lat="36.8153958" lon="-5.3973717"/>
+      <trkpt lat="36.8152968" lon="-5.3975131"/>
+      <trkpt lat="36.8149891" lon="-5.3976722"/>
+      <trkpt lat="36.8147592" lon="-5.3977473"/>
+      <trkpt lat="36.8146460" lon="-5.3978887"/>
+      <trkpt lat="36.8146955" lon="-5.3980477"/>
+      <trkpt lat="36.8148441" lon="-5.3982068"/>
+      <trkpt lat="36.8149113" lon="-5.3983614"/>
+      <trkpt lat="36.8147309" lon="-5.3983260"/>
+      <trkpt lat="36.8147380" lon="-5.3984763"/>
+      <trkpt lat="36.8145646" lon="-5.3982730"/>
+      <trkpt lat="36.8146000" lon="-5.3984277"/>
+      <trkpt lat="36.8145081" lon="-5.3983481"/>
+      <trkpt lat="36.8145505" lon="-5.3985028"/>
+      <trkpt lat="36.8144727" lon="-5.3985690"/>
+      <trkpt lat="36.8143984" lon="-5.3985293"/>
+      <trkpt lat="36.8143666" lon="-5.3986662"/>
+      <trkpt lat="36.8142923" lon="-5.3986441"/>
+      <trkpt lat="36.8143029" lon="-5.3987060"/>
+      <trkpt lat="36.8142180" lon="-5.3986176"/>
+      <trkpt lat="36.8141862" lon="-5.3987944"/>
+      <trkpt lat="36.8142905" lon="-5.3989166"/>
+      <trkpt lat="36.8146513" lon="-5.3990713"/>
+      <trkpt lat="36.8148918" lon="-5.3997075"/>
+      <trkpt lat="36.8148763" lon="-5.4005954"/>
+      <trkpt lat="36.8145638" lon="-5.4009257"/>
+      <trkpt lat="36.8143635" lon="-5.4011760"/>
+      <trkpt lat="36.8142315" lon="-5.4015819"/>
+      <trkpt lat="36.8142539" lon="-5.4017330"/>
+      <trkpt lat="36.8141443" lon="-5.4018494"/>
+      <trkpt lat="36.8139726" lon="-5.4022342"/>
+      <trkpt lat="36.8137745" lon="-5.4023093"/>
+      <trkpt lat="36.8138912" lon="-5.4025346"/>
+      <trkpt lat="36.8137816" lon="-5.4026185"/>
+      <trkpt lat="36.8136648" lon="-5.4025037"/>
+      <trkpt lat="36.8135149" lon="-5.4025283"/>
+      <trkpt lat="36.8135313" lon="-5.4024443"/>
+      <trkpt lat="36.8135302" lon="-5.4023584"/>
+      <trkpt lat="36.8134777" lon="-5.4024369"/>
+      <trkpt lat="36.8134036" lon="-5.4023786"/>
+      <trkpt lat="36.8133735" lon="-5.4025931"/>
+      <trkpt lat="36.8134723" lon="-5.4027621"/>
+      <trkpt lat="36.8134637" lon="-5.4029311"/>
+      <trkpt lat="36.8133714" lon="-5.4029016"/>
+      <trkpt lat="36.8134401" lon="-5.4030840"/>
+      <trkpt lat="36.8133692" lon="-5.4030732"/>
+      <trkpt lat="36.8135199" lon="-5.4031855"/>
+      <trkpt lat="36.8136783" lon="-5.4033465"/>
+      <trkpt lat="36.8138101" lon="-5.4034300"/>
+      <trkpt lat="36.8139018" lon="-5.4037331"/>
+      <trkpt lat="36.8143359" lon="-5.4040453"/>
+      <trkpt lat="36.8145165" lon="-5.4041888"/>
+      <trkpt lat="36.8147698" lon="-5.4046498"/>
+      <trkpt lat="36.8151427" lon="-5.4047225"/>
+      <trkpt lat="36.8154423" lon="-5.4045716"/>
+      <trkpt lat="36.8162766" lon="-5.4041147"/>
+    </trkseg>
+  </trk>
+</gpx>
